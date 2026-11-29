@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "NBFPEG"
+type: software
+abstract: "Hundreds of features computed from protein interaction networks, with the classifiers and validation code that use them to predict essential genes in bacteria, including organisms never seen in training."
+authors:
+  - given-names: "Karthik"
+    family-names: "Azhagesan"
+  - given-names: "Balaraman"
+    family-names: "Ravindran"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/nbfpeg"
+url: "https://ramanlab.github.io/software/nbfpeg/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Network-based Features Enable Prediction of Essential Genes Across Diverse Organisms"
+  authors:
+    - given-names: "Karthik"
+      family-names: "Azhagesan"
+    - given-names: "Balaraman"
+      family-names: "Ravindran"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "PLoS ONE"
+  year: 2018
+  volume: "13"
+  start: "e0208722"
+  doi: "10.1371/journal.pone.0208722"
+
